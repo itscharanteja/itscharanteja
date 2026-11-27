@@ -1,173 +1,199 @@
 <div align="center">
 
-<img src="./header.svg" alt="Charan Sri Teja Burra, Full-stack and AI Engineer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+  <img src="./assets/terminal-light.svg" width="100%" alt="Terminal: Charan Sri Teja Burra, full-stack and AI engineer in Stockholm. Open to full-stack, backend and AI roles in Sweden and India.">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2500&pause=700&color=00E5A8&background=0D111700&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=40&lines=%24+whoami+%E2%86%92+full-stack+%26+AI+engineer;%24+docker+compose+up+--build;%24+npm+run+ship+%E2%9C%85;%24+claude+%22build+the+RAG+pipeline%22;%24+production-grade%2C+end+to+end+%F0%9F%9A%80" alt="Terminal typing animation" />
-
-<br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=itscharanteja&label=Profile+views&color=6c8ef5&style=flat)
-[![Email](https://img.shields.io/badge/Email-charansriteja.burra%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:charansriteja.burra@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charan-sri-teja-burra-a386a5225/)
-
-</div>
-
----
-
-## About me
-
-- B.Sc. in Computer Science from Blekinge Institute of Technology (Swedish Institute Scholarship), B.Tech from JNTU Kakinada
-- Rebuilt a content automation workflow into a full SaaS platform as the sole developer
-- Day to day I build LLM applications with the Claude API: RAG, agentic pipelines, and the plumbing around them
-- Daily user of Claude Code and Codex
-- Currently open to full-stack, backend and AI engineering roles in Sweden and India
-
----
-
-## Tech stack
-
-<details open>
-<summary><b>Click to expand / collapse</b></summary>
-<br/>
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**Data**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**DevOps and cloud**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**AI**
-
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
-</details>
-
----
-
-## Featured projects
-
-<details>
-<summary><b>Content automation SaaS platform (Runix Software AB)</b></summary>
-<br/>
-
-Sole developer on a contract rebuilding Make.com workflows into a full SaaS content platform. It cut manual processing by about 60%.
-
-`Next.js` `Fastify` `TypeScript` `Supabase` `BullMQ` `Redis` `Docker` `GCP`
-
-</details>
-
-<details>
-<summary><b>Skift: two-step LLM pipeline</b></summary>
-<br/>
-
-A two-step LLM pipeline with GDPR-compliant anonymization before any data reaches the model.
-
-`TypeScript` `PostgreSQL` `Claude API`
-
-</details>
-
-<details>
-<summary><b>AI-powered ticketing assistant</b></summary>
-<br/>
-
-RAG-based support assistant with escalation logic that hands off to a human when confidence is low.
-
-`Node.js` `Express` `PostgreSQL` `Sequelize` `Claude API` `React` `Docker` `GitHub Actions`
-
-</details>
-
-<details>
-<summary><b>LinkedIn outreach automation</b></summary>
-<br/>
-
-Built for a hiring assessment: an MCP server wraps the profile-scraping step, a Google Sheets pipeline tracks leads, an LLM writes personalized notes, and a daily cron runs it all in Docker.
-
-`Python` `FastAPI` `Playwright` `MCP` `Docker`
-
-</details>
-
-<details>
-<summary><b>Industrial telemetry pipeline</b></summary>
-<br/>
-
-Simulates HVDC converter valve telemetry: OPC-UA source, Linux edge gateway, MQTT transport, cloud backend, and a REST-fed dashboard.
-
-`OPC-UA` `MQTT` `REST` `Linux`
-
-</details>
-
-<details>
-<summary><b>Computer vision thesis pipeline</b></summary>
-<br/>
-
-B.Sc. thesis on pose-based analysis with CPU optimization work. Submitted an upstream pull request to AlphaPose.
-
-`PyTorch` `AlphaPose` `MotionBERT` `YOLOv3` `OpenCV`
-
-</details>
-
----
-
-## GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itscharanteja&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itscharanteja&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=itscharanteja&theme=tokyonight&hide_border=true" alt="Streak" />
+<kbd><a href="#about">about</a></kbd>&nbsp;
+<kbd><a href="#projects">projects</a></kbd>&nbsp;
+<kbd><a href="#stack">stack</a></kbd>&nbsp;
+<kbd><a href="#contact">contact</a></kbd>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.charansriteja.com/">website ↗</a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/charan-sri-teja-b-a386a5225/">linkedin ↗</a>&nbsp;&nbsp;
+<a href="mailto:charansriteja.burra@gmail.com">email ↗</a>
 
 </div>
 
----
+<br/>
 
-## Contribution graph
+## ~/about
 
-<div align="center">
+```yaml
+name:      Charan Sri Teja Burra
+role:      Full-stack & AI Engineer
+based:     Stockholm, SE
+shipped:   Runix Software AB   # sole dev · workflows → SaaS · ~60% less manual work
+daily:     [Claude API, RAG, agentic pipelines, MCP, Claude Code, Codex]
+principle: "an AI answer is only as good as the evidence behind it"
+education:
+  - B.Sc. Computer Science, Blekinge Institute of Technology  # Swedish Institute Scholarship
+  - B.Tech, JNTU Kakinada
+open_to:   [full-stack, backend, ai engineering]  # Sweden · India
+```
 
-<img src="https://ghchart.rshah.org/6C8EF5/itscharanteja" alt="Contribution chart" width="85%" />
+## ~/projects
 
-</div>
+<sub>click to expand · each card shows how data flows through the system</sub>
 
----
+#### `evals & reliability`
 
-## Get in touch
+<details>
+<summary><b>harnesslab</b> &nbsp;<sub>optimizes agent harnesses against a 120-task benchmark, with an evidence ledger behind every answer</sub></summary>
+<br/>
 
-<div align="center">
+```
+task ─▶ dispatcher (BullMQ) ─▶ worker graph ─MCP─▶ read-only sandbox SQL
+                                    │
+                                    ▼
+                    evidence ledger ─▶ evaluator ─▶ holdout gate ─▶ promote
+```
+`typescript` `python` `fastify` `next.js` `bullmq` `postgres` `mcp` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/HarnessLab)
+</details>
 
-[![Email me](https://img.shields.io/badge/Email_me-6C8EF5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:charansriteja.burra@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charan-sri-teja-burra-a386a5225/)
+<details>
+<summary><b>weightpatch-lab</b> &nbsp;<sub>can an LLM repair a corrupted classifier through bounded weight edits? sealed tests and 8 control arms</sub></summary>
+<br/>
 
+```
+train ─▶ corrupt ─▶ blind LLM patch (bounded JSON) ─▶ validate ─▶ controls ─▶ freeze ─▶ sealed test
+```
+`python` `pytorch` `aws bedrock` `streamlit` · live runs on DeepSeek & Nemotron under $1 per model &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/Weight-Patch-Lab)
+</details>
 
-</div>
+<details>
+<summary><b>threadback</b> &nbsp;<sub>local-first interruption recovery for developers · Nebius × NVIDIA hackathon</sub></summary>
+<br/>
+
+```
+tb run ─▶ bounded capture ─▶ SQLite (WAL) ─▶ secret redaction ─▶ SHA-256 payload approval
+                                                                        │
+                                       cited resume capsule ◀─ Nemotron ◀┘
+```
+`rust` `tauri` `typescript` `sqlite` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/threadback)
+</details>
+
+<details>
+<summary><b>webops-agent</b> &nbsp;<sub>audits sites you're authorized to test and turns findings into evidence-backed issues</sub></summary>
+<br/>
+
+```
+approve origins ─▶ queue scan ─▶ crawl (Playwright) ─▶ checks ─▶ evidence ─▶ issues ─▶ report snapshot
+```
+`typescript` `python` `playwright` `bullmq` `aws bedrock` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/webops-agent)
+</details>
+
+#### `applied llm`
+
+<details>
+<summary><b>skift</b> &nbsp;<sub>restaurant staff scheduling that checks Swedish labor law and keeps PII out of prompts</sub></summary>
+<br/>
+
+```
+shifts + contracts ─▶ PII anonymizer ─▶ Claude ─▶ labor-law validator (Arbetstidslagen) ─▶ schedule
+```
+`next.js` `supabase (rls)` `claude api` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/scheduler)
+</details>
+
+<details>
+<summary><b>deallens</b> &nbsp;<sub>turns lead lists into acquisition-research priorities with explainable scores</sub></summary>
+<br/>
+
+```
+lead CSV ─▶ normalize & dedupe ─▶ SSRF-safe crawl ─▶ evidence ─▶ 3 deterministic scores ─▶ shortlist
+```
+`next.js` `fastify` `zod` `supabase` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/deallens)
+</details>
+
+<details>
+<summary><b>ai-ticketing-assistant</b> &nbsp;<sub>RAG support desk that hands off to a human when confidence is low</sub></summary>
+<br/>
+
+```
+ticket ─▶ ticket-service (postgres) ─▶ RAG ─▶ Claude ─┬─ confident ─▶ reply by email
+                                                      └─ unsure ────▶ escalate to human
+```
+`node` `express` `postgres` `react` `docker` `github actions` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/AI_Ticketing_assistant)
+</details>
+
+<details>
+<summary><b>amme-voice-agent</b> &nbsp;<sub>healthcare voice receptionist: grounded answers, no diagnoses, emergency escalation</sub></summary>
+<br/>
+
+```
+voice ─▶ Nova Sonic (STT) ─▶ ChromaDB RAG ─▶ Nova Lite + safety rules ─▶ speech
+```
+`fastapi` `chromadb` `bedrock` `react` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/AMME-VoiceAgent)
+</details>
+
+#### `systems`
+
+<details>
+<summary><b>ai-content-engine</b> &nbsp;<sub>multi-tenant content generation SaaS with queue workers and exports</sub></summary>
+<br/>
+
+```
+form ─▶ Fastify API ─▶ BullMQ / Redis ─▶ worker ─▶ outputs ─▶ JSON · TXT · PDF
+```
+`next.js` `fastify` `bullmq` `redis` `supabase` `docker` &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/AI_Content_Engeine_SaaS) · [live](https://ai-content-engeine-saa-s-web.vercel.app)
+</details>
+
+<details>
+<summary><b>hvdc-digital-twin</b> &nbsp;<sub>edge-to-cloud industrial telemetry demonstrator</sub></summary>
+<br/>
+
+```
+OPC UA sim ─▶ edge gateway (validate, store & forward) ─▶ MQTT/TLS ─▶ FastAPI twin ─▶ postgres ─▶ react
+```
+`python` `opc ua` `mqtt` `fastapi` `postgres` `react`
+</details>
+
+<details>
+<summary><b>pose-estimation-thesis</b> &nbsp;<sub>B.Sc. thesis: cyclist biomechanics from video</sub></summary>
+<br/>
+
+```
+video ─▶ AlphaPose (2D) ─▶ MotionBERT (3D, temporal smoothing) ─▶ biomechanics ─▶ streamlit
+```
+`pytorch` `opencv` `streamlit` · opened an [upstream PR to AlphaPose](https://github.com/MVIG-SJTU/AlphaPose/pull/1232) for CPU-only runs &nbsp;→&nbsp; [repo](https://github.com/itscharanteja/Human_Pose_Estimation_Streamlit)
+</details>
+
+<details>
+<summary><sub>+ more</sub></summary>
+<br/>
+
+[transcript-checklist-qa](https://github.com/itscharanteja/AutoTranscriptionChecklist) · scores call transcripts against a checklist, with an evidence quote per item<br/>
+[linkedin-outreach](https://github.com/itscharanteja/Linkedin_Outreach_Automation) · multi-pass LLM notes, rate-limit safety, circuit breaker<br/>
+[job-tracker](https://github.com/itscharanteja/job_tracker) · Gmail → local LLM → kanban; nothing leaves the machine<br/>
+[email-routing](https://github.com/itscharanteja/email-routing-system) · rules first, LLM second, humans for the uncertain cases<br/>
+[fyndak](https://github.com/itscharanteja/FYNDAK) · real-time auctions on Supabase Realtime with Swish payments<br/>
+[jobportal-aspnet](https://github.com/itscharanteja/JobPortal_ASP.NET) · ASP.NET Core + React job portal with JWT roles
+</details>
+
+## ~/stack
+
+```
+lang    typescript · python · javascript · rust · c# · c++
+web     react · next.js · tailwind · mantine · vite · tauri
+api     node · fastify · express · fastapi · asp.net core
+data    postgres · supabase · redis · bullmq · sqlite · chromadb
+ai      claude api · mcp · aws bedrock · ollama · rag · evals · pytorch
+infra   docker · github actions · gcp · aws · vercel · linux
+```
+
+<details>
+<summary><sub>github stats</sub></summary>
+<br/>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=itscharanteja&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itscharanteja&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages" />
+</details>
+
+## ~/contact
+
+```sh
+$ mail charansriteja.burra@gmail.com   # hiring? say hi
+```
+<a href="mailto:charansriteja.burra@gmail.com">email ↗</a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/charan-sri-teja-b-a386a5225/">linkedin ↗</a>&nbsp;&nbsp;
+<a href="https://www.charansriteja.com/">website ↗</a>
