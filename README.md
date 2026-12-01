@@ -24,12 +24,10 @@
 name:      Charan Sri Teja Burra
 role:      Full-stack & AI Engineer
 based:     Stockholm, SE
-shipped:   Runix Software AB   # sole dev · workflows → SaaS · ~60% less manual work
 daily:     [Claude API, RAG, agentic pipelines, MCP, Claude Code, Codex]
 principle: "an AI answer is only as good as the evidence behind it"
 education:
-  - B.Sc. Computer Science, Blekinge Institute of Technology  # Swedish Institute Scholarship
-  - B.Tech, JNTU Kakinada
+  - Bachelor's in Computer Science
 open_to:   [full-stack, backend, ai engineering]  # Sweden · India
 ```
 
